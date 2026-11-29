@@ -25,7 +25,7 @@ I'm particularly interested in **Data Analytics, Data Science, Artificial Intell
 
 ## Featured Projects
 
-### NeuroPlant AI — Industrial IoT and Smart Manufacturing Platform
+### NeuroPlant AI — Industrial AI and Smart Factory Digital Twin Platform
 
 A 10-layer Industry 4.0 platform for a simulated automotive drivetrain factory (3 production lines, 12 CNC machines, assembly robot, support assets), covering connected factory operations, machine monitoring and digital-twin visualization.
 
@@ -37,9 +37,9 @@ A 10-layer Industry 4.0 platform for a simulated automotive drivetrain factory (
 
 **Technologies:** Python, MQTT, OPC-UA, InfluxDB, PostgreSQL, Redis, Grafana, FastAPI, Streamlit, XGBoost, LSTM, SHAP, MLflow, LangChain, React, Three.js, Docker.
 
-[View Repository](https://github.com/AnujPatil02/REPLACE-WITH-NEUROPLANT-REPO)
+[View Repository](https://github.com/AnujPatil02/NeuroPlant-AI)
 
-### 2. OpsIntel AI — Manufacturing Intelligence Platform
+### 2. OpsIntel AI — Manufacturing Operations Intelligence Platform
 
 An end-to-end analytics platform that analyses operational performance across 5 simulated plants and 3 production lines (32,400 records) and turns it into decision-ready dashboards.
 
@@ -49,9 +49,9 @@ An end-to-end analytics platform that analyses operational performance across 5 
 
 **Technologies:** Python, SQL, PostgreSQL, TimescaleDB, FastAPI, Docker, Power BI, Tableau, Streamlit, Scikit-learn, Prophet, LangChain
 
-[View Repository](https://github.com/AnujPatil02/REPLACE-WITH-OPSINTEL-REPO)
+[View Repository](https://github.com/AnujPatil02/OpsIntel-AI)
 
-### 3. WindSense AI — Wind Turbine Intelligence and Predictive Maintenance
+### 3. WindSense AI — Wind Turbine Predictive Maintenance Platform
 
 A multi-agent predictive-maintenance system for a simulated 5-turbine, 10 MW wind farm that monitors turbine health and supports maintenance decisions.
 
@@ -64,7 +64,7 @@ A multi-agent predictive-maintenance system for a simulated 5-turbine, 10 MW win
 
 [View Repository](https://github.com/AnujPatil02/WindSense-AI)
 
-### 4. HydroSight: Reservoir Analytics and Hydropower Optimization
+### 4. HydroSight: Reservoir Analytics and Hydropower Optimization Platform
 
 An end-to-end decision-support platform for reservoir monitoring, forecasting and hydropower operations.
 
