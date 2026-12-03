@@ -127,8 +127,6 @@ A decision-support project for reservoir monitoring, water-level forecasting and
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnujPatil02&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AnujPatil02&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
