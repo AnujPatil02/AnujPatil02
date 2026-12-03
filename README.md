@@ -27,7 +27,7 @@ I build projects that combine data, analytics, machine learning and dashboards t
 
 ## Featured Projects
 
-### 1. NeuroPlant AI: Industrial AI & Smart Factory Digital Twin Platform
+### 1. NeuroPlant AI – Industrial AI & Smart Factory Digital Twin Platform
 
 A smart factory platform built around a simulated automotive drivetrain plant (3 production lines, 12 CNC machines, 1 assembly robot and supporting assets).
 
@@ -44,9 +44,9 @@ A smart factory platform built around a simulated automotive drivetrain plant (3
 
 ---
 
-### 2. OpsIntel AI: Manufacturing Operations Intelligence Platform
+### 2. OpsIntel AI – Manufacturing Operations Intelligence Platform
 
-An end-to-end manufacturing analytics project covering 5 simulated plants and 3 production lines, using a dataset of 32,400 records.
+An end-to-end manufacturing analytics project covering 5 simulated plants, using a dataset of 32,400 records.
 
 - Designed a PostgreSQL and TimescaleDB star-schema data model with a Dockerized FastAPI backend
 - Wrote SQL queries using CTEs and window functions to analyse manufacturing performance
@@ -61,9 +61,9 @@ An end-to-end manufacturing analytics project covering 5 simulated plants and 3 
 
 ---
 
-### 3. WindSense AI: Wind Turbine Predictive Maintenance Platform
+### 3. WindSense AI – Wind Turbine Predictive Maintenance Platform
 
-A predictive maintenance project for a simulated 5-turbine, 10 MW wind farm.
+A predictive-maintenance system for a simulated 5-turbine, 10 MW wind farm that monitors turbine health and supports maintenance decisions.
 
 - Simulated SCADA-style sensor data (temperature, vibration, RPM, power, gearbox oil pressure) sent through MQTT and stored in InfluxDB
 - Compared LSTM Autoencoder and Isolation Forest for anomaly detection
@@ -78,7 +78,7 @@ A predictive maintenance project for a simulated 5-turbine, 10 MW wind farm.
 
 ---
 
-### 4. HydroSight: Reservoir Analytics & Hydropower Optimization Platform
+### 4. HydroSight – Reservoir Analytics & Hydropower Optimization Platform
 
 A decision-support project for reservoir monitoring, water-level forecasting and hydropower planning, using simulated data for 10 Indian reservoirs based on CWC specifications.
 
