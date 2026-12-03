@@ -1,4 +1,4 @@
-# Hi, I'm Anuj Patil 👋
+# Hi, I'm Anuj Patil
 
 ### Final-Year CSE Student | Data Analyst · Data Scientist · AI Engineer | Open to Internships
 
