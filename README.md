@@ -2,7 +2,7 @@
 
 ### Final-Year CSE Student (2027) | Data Analytics · Data Science · Applied AI | Open to Internships
 
-I'm a final-year Computer Science and Engineering (IoT and Cybersecurity) student at Smt. Indira Gandhi College of Engineering, University of Mumbai, graduating in 2027.
+I'm a final-year Computer Science and Engineering (IoT and Cybersecurity) student at Smt. Indira Gandhi College of Engineering, Ghansoli, graduating in 2027.
 
 I build end-to-end projects that combine data pipelines, analytics, machine learning and dashboards to support better decisions. I'm mainly interested in **Data Analytics, Business Intelligence, Data Science and AI Engineering**, especially in manufacturing, automotive and renewable energy.
 
